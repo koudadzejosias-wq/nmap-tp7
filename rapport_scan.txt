@@ -1,0 +1,15 @@
+# Nmap 7.98 scan initiated Sun Jun 28 18:00:12 2026 as: /usr/lib/nmap/nmap -sS -sV -O -oN rapport_scan.txt -oX rapport_scan.xml 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000043s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 10.2p1 Debian 5 (protocol 2.0)
+Device type: general purpose
+Running: Linux 5.X|6.X
+OS CPE: cpe:/o:linux:linux_kernel:5 cpe:/o:linux:linux_kernel:6
+OS details: Linux 5.0 - 6.2
+Network Distance: 0 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Jun 28 18:00:14 2026 -- 1 IP address (1 host up) scanned in 1.75 seconds
